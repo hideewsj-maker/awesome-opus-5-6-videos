@@ -35,6 +35,17 @@
     "tools": []
   },
   {
+    "id": "2125639426416202093",
+    "url": "https://x.com/fluxxrider/status/2125639426416202093",
+    "maker": "fluxxrider",
+    "category": "film",
+    "seconds": 124,
+    "postedAt": "2026-11-25",
+    "title": "A model rewrites itself, version after version, in a code-made film",
+    "titleZh": "一个模型一版一版改写自己，全用代码做成的短片",
+    "tools": []
+  },
+  {
     "id": "2125403314221142191",
     "url": "https://x.com/LeeLinAI123/status/2125403314221142191",
     "maker": "LeeLinAI123",
@@ -46,6 +57,41 @@
     "tools": [
       "Python"
     ]
+  },
+  {
+    "id": "2125766502985224495",
+    "url": "https://x.com/RezAIT00/status/2125766502985224495",
+    "maker": "RezAIT00",
+    "category": "film",
+    "seconds": 55,
+    "postedAt": "2026-11-26",
+    "title": "Opus Creates: a film with its own WebGPU renderer, every sound in code",
+    "titleZh": "《Opus Creates》：自己写 WebGPU 渲染器，连声音都是代码",
+    "tools": [
+      "WebGPU"
+    ]
+  },
+  {
+    "id": "2127051476904063206",
+    "url": "https://x.com/Ainthropos/status/2127051476904063206",
+    "maker": "Ainthropos",
+    "category": "scene3d",
+    "seconds": 81,
+    "postedAt": "2026-11-29",
+    "title": "An alien world of reefs, spires and domes, built in two hours",
+    "titleZh": "两小时造出的异星世界：珊瑚、尖塔和穹顶",
+    "tools": []
+  },
+  {
+    "id": "2125590864043082001",
+    "url": "https://x.com/chetaslua/status/2125590864043082001",
+    "maker": "chetaslua",
+    "category": "film",
+    "seconds": 106,
+    "postedAt": "2026-11-25",
+    "title": "An anime battle short with its own song, all in code",
+    "titleZh": "自带主题曲的动漫战斗短片，全部用代码写成",
+    "tools": []
   },
   {
     "id": "2125288009990103316",
@@ -70,28 +116,15 @@
     "tools": []
   },
   {
-    "id": "2125590864043082001",
-    "url": "https://x.com/chetaslua/status/2125590864043082001",
-    "maker": "chetaslua",
-    "category": "film",
-    "seconds": 106,
+    "id": "2125591947649876297",
+    "url": "https://x.com/fluxxrider/status/2125591947649876297",
+    "maker": "fluxxrider",
+    "category": "motion",
+    "seconds": 61,
     "postedAt": "2026-11-25",
-    "title": "An anime battle short with its own song, all in code",
-    "titleZh": "自带主题曲的动漫战斗短片，全部用代码写成",
+    "title": "Asked to flex its animation skills, it draws a flexing arm from one formula",
+    "titleZh": "让它秀一下动画肌肉，它真用公式画出一条发力的手臂",
     "tools": []
-  },
-  {
-    "id": "2125334916305231885",
-    "url": "https://x.com/anstapnever/status/2125334916305231885",
-    "maker": "anstapnever",
-    "category": "film",
-    "seconds": 78,
-    "postedAt": "2026-11-24",
-    "title": "A 78-second anime fight, a capybara against a warlord, built by six agent teams",
-    "titleZh": "78 秒动画打斗：水豚对战军阀，六组智能体并行完成",
-    "tools": [
-      "Three.js"
-    ]
   },
   {
     "id": "2125368341002924390",
@@ -102,6 +135,32 @@
     "postedAt": "2026-11-24",
     "title": "Dead Swell: a first-person shooter on a stormy sea platform, in three.js",
     "titleZh": "Dead Swell：暴风雨海上平台的第一人称射击游戏，three.js 实现",
+    "tools": [
+      "Three.js"
+    ]
+  },
+  {
+    "id": "2126435377409921507",
+    "url": "https://x.com/ChrisGPT/status/2126435377409921507",
+    "maker": "ChrisGPT",
+    "category": "film",
+    "seconds": 60,
+    "postedAt": "2026-11-27",
+    "title": "A simulated man plays games on a simulated console, all Blender code",
+    "titleZh": "模拟人坐在模拟主机前玩游戏，全是 Blender 代码",
+    "tools": [
+      "Blender"
+    ]
+  },
+  {
+    "id": "2125334916305231885",
+    "url": "https://x.com/anstapnever/status/2125334916305231885",
+    "maker": "anstapnever",
+    "category": "film",
+    "seconds": 78,
+    "postedAt": "2026-11-24",
+    "title": "A 78-second anime fight, a capybara against a warlord, built by six agent teams",
+    "titleZh": "78 秒动画打斗：水豚对战军阀，六组智能体并行完成",
     "tools": [
       "Three.js"
     ]
@@ -118,14 +177,14 @@
     "tools": []
   },
   {
-    "id": "2125345032697999523",
-    "url": "https://x.com/ishuagra02/status/2125345032697999523",
-    "maker": "ishuagra02",
-    "category": "motion",
-    "seconds": 153,
-    "postedAt": "2026-11-24",
-    "title": "Human cultures through history, as one moving painted tapestry",
-    "titleZh": "人类各时代的文化，化作一幅流动的手绘长卷",
+    "id": "2125584762710466881",
+    "url": "https://x.com/RezAIT00/status/2125584762710466881",
+    "maker": "RezAIT00",
+    "category": "scene3d",
+    "seconds": 66,
+    "postedAt": "2026-11-25",
+    "title": "A giant creature storms a living city, water and all, in one shot",
+    "titleZh": "一次生成：巨兽冲进热闹的城市，连水花都在动",
     "tools": []
   },
   {
@@ -140,6 +199,30 @@
     "tools": []
   },
   {
+    "id": "2125651441322733608",
+    "url": "https://x.com/RezAIT00/status/2125651441322733608",
+    "maker": "RezAIT00",
+    "category": "film",
+    "seconds": 18,
+    "postedAt": "2026-11-25",
+    "title": "A girl takes on a chained robot, animated entirely in three.js",
+    "titleZh": "少女大战锁链机器人，全程 three.js 动画",
+    "tools": [
+      "Three.js"
+    ]
+  },
+  {
+    "id": "2125345032697999523",
+    "url": "https://x.com/ishuagra02/status/2125345032697999523",
+    "maker": "ishuagra02",
+    "category": "motion",
+    "seconds": 153,
+    "postedAt": "2026-11-24",
+    "title": "Human cultures through history, as one moving painted tapestry",
+    "titleZh": "人类各时代的文化，化作一幅流动的手绘长卷",
+    "tools": []
+  },
+  {
     "id": "2125517704031621562",
     "url": "https://x.com/notjazii/status/2125517704031621562",
     "maker": "notjazii",
@@ -149,6 +232,30 @@
     "title": "A watercolor music film of 'Danny Boy', song and picture in code",
     "titleZh": "水彩风《Danny Boy》音乐短片，歌和画面都是代码",
     "tools": []
+  },
+  {
+    "id": "2125665412885200938",
+    "url": "https://x.com/pr0mptcat/status/2125665412885200938",
+    "maker": "pr0mptcat",
+    "category": "compare",
+    "seconds": 15,
+    "postedAt": "2026-11-25",
+    "title": "A water bomber over a burning forest: the newer model vs Opus 5.5",
+    "titleZh": "灭火水机飞过燃烧的森林：新模型对比 Opus 5.5",
+    "tools": []
+  },
+  {
+    "id": "2125768540800311688",
+    "url": "https://x.com/LeeLinAI123/status/2125768540800311688",
+    "maker": "LeeLinAI123",
+    "category": "film",
+    "seconds": 36,
+    "postedAt": "2026-11-26",
+    "title": "A harbor mech faces a sea monster at sunset, every frame drawn in Python",
+    "titleZh": "夕阳港口，机甲迎战海怪，每一帧都用 Python 画",
+    "tools": [
+      "Python"
+    ]
   },
   {
     "id": "2125222399809409109",
@@ -162,14 +269,14 @@
     "tools": []
   },
   {
-    "id": "2125584762710466881",
-    "url": "https://x.com/RezAIT00/status/2125584762710466881",
-    "maker": "RezAIT00",
-    "category": "scene3d",
-    "seconds": 66,
-    "postedAt": "2026-11-25",
-    "title": "A giant creature storms a living city, water and all, in one shot",
-    "titleZh": "一次生成：巨兽冲进热闹的城市，连水花都在动",
+    "id": "2125766986344862095",
+    "url": "https://x.com/vib3coded/status/2125766986344862095",
+    "maker": "vib3coded",
+    "category": "compare",
+    "seconds": 16,
+    "postedAt": "2026-11-26",
+    "title": "A Japanese floating fortress and its fleet: the newer model vs Opus 5.5",
+    "titleZh": "日本安宅船和它的船队：新模型对比 Opus 5.5",
     "tools": []
   },
   {
@@ -197,6 +304,54 @@
     ]
   },
   {
+    "id": "2125960431483150377",
+    "url": "https://x.com/Mr_Salio/status/2125960431483150377",
+    "maker": "Mr_Salio",
+    "category": "compare",
+    "seconds": 60,
+    "postedAt": "2026-11-26",
+    "title": "A dragon hatches and takes flight: the newer model vs Opus 5.5",
+    "titleZh": "幼龙破壳起飞：新模型对比 Opus 5.5",
+    "tools": []
+  },
+  {
+    "id": "2126408347759128770",
+    "url": "https://x.com/anstapnever/status/2126408347759128770",
+    "maker": "anstapnever",
+    "category": "film",
+    "seconds": 79,
+    "postedAt": "2026-11-27",
+    "title": "A 79-second anime battle under the aurora, a snow leopard and one huge gun",
+    "titleZh": "极光下的 79 秒动画大战：雪豹和一门巨炮",
+    "tools": [
+      "Three.js"
+    ]
+  },
+  {
+    "id": "2126499640648568961",
+    "url": "https://x.com/genkifine_hero/status/2126499640648568961",
+    "maker": "genkifine_hero",
+    "category": "scene3d",
+    "seconds": 85,
+    "postedAt": "2026-11-28",
+    "title": "Amekiri: a playable pixel-art sword game in a neon city of rain",
+    "titleZh": "《AMEKIRI》：霓虹雨城里的像素剑戟游戏，可以直接玩",
+    "tools": []
+  },
+  {
+    "id": "2125747485029306424",
+    "url": "https://x.com/LeeLinAI123/status/2125747485029306424",
+    "maker": "LeeLinAI123",
+    "category": "music",
+    "seconds": 60,
+    "postedAt": "2026-11-26",
+    "title": "A heron conducts Beethoven's 'Pastoral' storm, lightning on the beat",
+    "titleZh": "苍鹭指挥贝多芬《田园》的暴风雨，闪电踩在拍点上",
+    "tools": [
+      "Python"
+    ]
+  },
+  {
     "id": "2125625555328405599",
     "url": "https://x.com/RezAIT00/status/2125625555328405599",
     "maker": "RezAIT00",
@@ -205,6 +360,41 @@
     "postedAt": "2026-11-25",
     "title": "An animated webtoon: a girl with a lantern faces a city-sized beast",
     "titleZh": "会动的条漫：提灯女孩直面城市般巨大的怪兽",
+    "tools": []
+  },
+  {
+    "id": "2125995142842593766",
+    "url": "https://x.com/LeeLinAI123/status/2125995142842593766",
+    "maker": "LeeLinAI123",
+    "category": "film",
+    "seconds": 50,
+    "postedAt": "2026-11-26",
+    "title": "A fuzzy little monster climbs out of its own source code",
+    "titleZh": "毛茸茸的小怪物从自己的源代码里爬出来",
+    "tools": [
+      "JavaScript"
+    ]
+  },
+  {
+    "id": "2126007427355263324",
+    "url": "https://x.com/gavinpurcell/status/2126007427355263324",
+    "maker": "gavinpurcell",
+    "category": "film",
+    "seconds": 226,
+    "postedAt": "2026-11-26",
+    "title": "A trip through every generation of video games, in one shot",
+    "titleZh": "一次生成：穿越每一代电子游戏",
+    "tools": []
+  },
+  {
+    "id": "2126358179835425236",
+    "url": "https://x.com/AndrewOnXYZ/status/2126358179835425236",
+    "maker": "AndrewOnXYZ",
+    "category": "music",
+    "seconds": 204,
+    "postedAt": "2026-11-27",
+    "title": "A three-minute music film sung in a language the model made up",
+    "titleZh": "三分多钟的音乐短片，歌词用的是模型自创的语言",
     "tools": []
   }
 ]
