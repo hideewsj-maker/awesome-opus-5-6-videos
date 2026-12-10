@@ -13,6 +13,19 @@
     ]
   },
   {
+    "id": "2127470136512954771",
+    "url": "https://x.com/chetaslua/status/2127470136512954771",
+    "maker": "chetaslua",
+    "category": "film",
+    "seconds": 21,
+    "postedAt": "2026-11-30",
+    "title": "A lonely chick finds a fallen star under the aurora, made in Blender",
+    "titleZh": "孤单的小鸟在极光下捡到一颗落下的星星，Blender 制作",
+    "tools": [
+      "Blender"
+    ]
+  },
+  {
     "id": "2125331978891461023",
     "url": "https://x.com/chetaslua/status/2125331978891461023",
     "maker": "chetaslua",
@@ -105,6 +118,17 @@
     "tools": []
   },
   {
+    "id": "2130303642154549535",
+    "url": "https://x.com/Octoberry/status/2130303642154549535",
+    "maker": "Octoberry",
+    "category": "scene3d",
+    "seconds": 90,
+    "postedAt": "2026-12-08",
+    "title": "The Portal: one flight through world after world, built in 30 minutes",
+    "titleZh": "《The Portal》：一口气穿过一个又一个世界，30 分钟做完",
+    "tools": []
+  },
+  {
     "id": "2125235869716287677",
     "url": "https://x.com/notjazii/status/2125235869716287677",
     "maker": "notjazii",
@@ -138,6 +162,17 @@
     "tools": [
       "Three.js"
     ]
+  },
+  {
+    "id": "2129954704050295031",
+    "url": "https://x.com/Octoberry/status/2129954704050295031",
+    "maker": "Octoberry",
+    "category": "scene3d",
+    "seconds": 45,
+    "postedAt": "2026-12-07",
+    "title": "A space battle game over Earth, made from one prompt in an hour",
+    "titleZh": "地球上空的太空大战游戏，一条提示词一小时做完",
+    "tools": []
   },
   {
     "id": "2126435377409921507",
@@ -186,6 +221,19 @@
     "title": "A giant creature storms a living city, water and all, in one shot",
     "titleZh": "一次生成：巨兽冲进热闹的城市，连水花都在动",
     "tools": []
+  },
+  {
+    "id": "2130502729143587229",
+    "url": "https://x.com/Jimosax/status/2130502729143587229",
+    "maker": "Jimosax",
+    "category": "film",
+    "seconds": 72,
+    "postedAt": "2026-12-09",
+    "title": "No 3D engine allowed: it wrote its own path tracer and rendered for 14 hours",
+    "titleZh": "不许用任何 3D 引擎：它自己写了路径追踪器，渲染了 14 小时",
+    "tools": [
+      "CUDA"
+    ]
   },
   {
     "id": "2125578816529805529",
@@ -291,6 +339,43 @@
     "tools": []
   },
   {
+    "id": "2127434428104228928",
+    "url": "https://x.com/vib3coded/status/2127434428104228928",
+    "maker": "vib3coded",
+    "category": "scene3d",
+    "seconds": 30,
+    "postedAt": "2026-11-30",
+    "title": "An anti-gravity racing game in three.js, built in 44 minutes",
+    "titleZh": "three.js 反重力赛车游戏，44 分钟做完",
+    "tools": [
+      "Three.js"
+    ]
+  },
+  {
+    "id": "2130214793344594311",
+    "url": "https://x.com/exploraX_/status/2130214793344594311",
+    "maker": "exploraX_",
+    "category": "film",
+    "seconds": 20,
+    "postedAt": "2026-12-08",
+    "title": "A cyclist rides a cliff path under a frozen breaking wave, one FPV shot",
+    "titleZh": "骑车人沿悬崖小路穿过凝固的巨浪，一镜到底的 FPV",
+    "tools": [
+      "Blender"
+    ]
+  },
+  {
+    "id": "2127796654082572431",
+    "url": "https://x.com/pr0mptcat/status/2127796654082572431",
+    "maker": "pr0mptcat",
+    "category": "compare",
+    "seconds": 30,
+    "postedAt": "2026-12-01",
+    "title": "A snowmobile race through the mountains: the newer model vs Opus 5.5",
+    "titleZh": "雪地摩托穿山竞速：新模型对比 Opus 5.5",
+    "tools": []
+  },
+  {
     "id": "2125430728305369324",
     "url": "https://x.com/RezAIT00/status/2125430728305369324",
     "maker": "RezAIT00",
@@ -339,17 +424,15 @@
     "tools": []
   },
   {
-    "id": "2125747485029306424",
-    "url": "https://x.com/LeeLinAI123/status/2125747485029306424",
-    "maker": "LeeLinAI123",
-    "category": "music",
-    "seconds": 60,
-    "postedAt": "2026-11-26",
-    "title": "A heron conducts Beethoven's 'Pastoral' storm, lightning on the beat",
-    "titleZh": "苍鹭指挥贝多芬《田园》的暴风雨，闪电踩在拍点上",
-    "tools": [
-      "Python"
-    ]
+    "id": "2130680552424456332",
+    "url": "https://x.com/Octoberry/status/2130680552424456332",
+    "maker": "Octoberry",
+    "category": "film",
+    "seconds": 402,
+    "postedAt": "2026-12-09",
+    "title": "Asked to make a film about itself: a six-minute story, all code",
+    "titleZh": "让它拍一部关于自己的片子：六分多钟的故事，全是代码",
+    "tools": []
   },
   {
     "id": "2125625555328405599",
@@ -361,6 +444,19 @@
     "title": "An animated webtoon: a girl with a lantern faces a city-sized beast",
     "titleZh": "会动的条漫：提灯女孩直面城市般巨大的怪兽",
     "tools": []
+  },
+  {
+    "id": "2125747485029306424",
+    "url": "https://x.com/LeeLinAI123/status/2125747485029306424",
+    "maker": "LeeLinAI123",
+    "category": "music",
+    "seconds": 60,
+    "postedAt": "2026-11-26",
+    "title": "A heron conducts Beethoven's 'Pastoral' storm, lightning on the beat",
+    "titleZh": "苍鹭指挥贝多芬《田园》的暴风雨，闪电踩在拍点上",
+    "tools": [
+      "Python"
+    ]
   },
   {
     "id": "2125995142842593766",
@@ -387,6 +483,28 @@
     "tools": []
   },
   {
+    "id": "2128288090041327734",
+    "url": "https://x.com/AndrewOnXYZ/status/2128288090041327734",
+    "maker": "AndrewOnXYZ",
+    "category": "film",
+    "seconds": 260,
+    "postedAt": "2026-12-03",
+    "title": "Four minutes of neon halls, a vault and a giant robot face",
+    "titleZh": "四分多钟：霓虹大厅、金库和一张巨大的机器人脸",
+    "tools": []
+  },
+  {
+    "id": "2129415799828082892",
+    "url": "https://x.com/AndrewOnXYZ/status/2129415799828082892",
+    "maker": "AndrewOnXYZ",
+    "category": "film",
+    "seconds": 228,
+    "postedAt": "2026-12-06",
+    "title": "'I have arrived': a figure crosses ice and fire in a four-minute film",
+    "titleZh": "《I have arrived》：一个身影穿过冰与火的四分钟短片",
+    "tools": []
+  },
+  {
     "id": "2126358179835425236",
     "url": "https://x.com/AndrewOnXYZ/status/2126358179835425236",
     "maker": "AndrewOnXYZ",
@@ -396,5 +514,18 @@
     "title": "A three-minute music film sung in a language the model made up",
     "titleZh": "三分多钟的音乐短片，歌词用的是模型自创的语言",
     "tools": []
+  },
+  {
+    "id": "2130001403003224134",
+    "url": "https://x.com/masamunecode/status/2130001403003224134",
+    "maker": "masamunecode",
+    "category": "scene3d",
+    "seconds": 37,
+    "postedAt": "2026-12-07",
+    "title": "A ski village in polar night: 546 trees, 170 skiers, lifts that run",
+    "titleZh": "极夜里的滑雪小镇：546 棵树、170 个滑雪者、缆车真的在转",
+    "tools": [
+      "Blender"
+    ]
   }
 ]
